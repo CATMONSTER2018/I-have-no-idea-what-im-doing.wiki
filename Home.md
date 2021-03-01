@@ -1,0 +1,2 @@
+Welcome to the I-have-no-idea-what-im-doing wiki!
+I am a beginner coder and I only made this so I could follow a friend. I decided that this might make me seem like a follow-bot so I wanted to make something. I have absolutely no idea how GitHub works so tips and advice are GREATLY appreciated.
